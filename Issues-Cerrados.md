@@ -1,5 +1,107 @@
 # Issues Cerrados - Servidor Eureka
 
+## #31: chore(deps): bump spring-boot-starter-parent to 3.4.3
+**Creado:** 2025-02-21T21:50:01+00:00
+**Cerrado:** 2025-02-21T21:50:28+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** documentation, enhancement
+
+* Core updates:
+- update spring-boot-starter-parent from 3.4.2 to 3.4.3
+- verify spring cloud compatibility
+- update transitive dependencies
+
+* Dependency verification:
+- spring-boot-actuator
+- spring-cloud-netflix
+- spring-boot-test
+- caffeine cache
+- logging dependencies
+
+* Testing:
+- run complete test suite
+- verify actuator endpoints
+- check service registration
+- validate metrics and monitoring
+- confirm health checks
+- review logs and traces
+
+* Documentation:
+- update version references
+- document breaking changes
+- add rollback instructions
+- verify configuration examples
+
+Security: This update includes important security fixes from Spring Boot 3.4.3
+
+Closes #30
+
+---
+
+## #30: Actualizar Spring Boot a versión 3.4.3 y dependencias relacionadas
+**Creado:** 2025-02-21T21:43:53+00:00
+**Cerrado:** 2025-02-21T21:50:29+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** documentation
+
+## Título
+Actualizar Spring Boot a versión 3.4.3 y dependencias relacionadas
+
+## Descripción
+Se requiere actualizar Spring Boot de la versión 3.4.2 a 3.4.3 para aprovechar las últimas mejoras de seguridad y rendimiento.
+
+### Cambios Necesarios
+
+#### Core Updates
+- [ ] Actualizar `spring-boot-starter-parent` a 3.4.3
+- [ ] Verificar compatibilidad con Spring Cloud
+- [ ] Actualizar dependencias transitivas
+
+#### Dependencias a Revisar
+1. Spring Boot Actuator
+2. Spring Cloud Netflix
+3. Spring Boot Test
+4. Caffeine Cache
+5. Dependencias de logging
+
+### Verificaciones
+
+#### Tests
+- [ ] Ejecutar suite completa de tests
+- [ ] Verificar endpoints de Actuator
+- [ ] Comprobar registro de servicios
+- [ ] Validar métricas y monitoreo
+
+#### Funcionalidad
+- [ ] Verificar registro de servicios
+- [ ] Comprobar descubrimiento
+- [ ] Validar health checks
+- [ ] Revisar logs y trazas
+
+### Consideraciones
+- Backup de configuración actual
+- Documentar cambios en breaking changes
+- Plan de rollback si necesario
+- Actualizar documentación
+
+## Labels
+- dependencies
+- security
+- enhancement
+- spring-boot
+
+## Prioridad
+Alta - Actualización de seguridad
+
+## Estimación
+1 story point
+
+---
+
 ## #29: fix(wiki): improve error handling and wiki content formatting
 **Creado:** 2025-02-15T00:36:35+00:00
 **Cerrado:** 2025-02-15T00:36:48+00:00
