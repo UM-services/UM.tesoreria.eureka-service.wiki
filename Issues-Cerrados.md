@@ -1,5 +1,21 @@
 # Issues Cerrados - Servidor Eureka
 
+## #34: chore(deps): actualizar versiones y configuración inicial
+**Creado:** 2025-03-29T10:52:22+00:00
+**Cerrado:** 2025-03-29T10:52:31+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** enhancement
+
+- Actualizar Spring Boot a 3.4.4
+- Actualizar Spring Cloud a 2024.0.1
+- Actualizar documentación y scripts
+
+Closes #32
+
+---
+
 ## #33: chore(deps): actualizar versiones y configuración inicial
 **Creado:** 2025-03-29T10:45:18+00:00
 **Cerrado:** 2025-03-29T10:45:56+00:00
