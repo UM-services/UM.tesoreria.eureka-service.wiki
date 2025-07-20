@@ -1,13 +1,15 @@
-# UM Tesorería Eureka Service
+# 📋 Wiki del Proyecto Eterea Import Service
 
-Bienvenido a la Wiki del Servidor Eureka de UM Tesorería.
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
-## Propósito
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
-El Servidor Eureka es el componente central de registro y descubrimiento de servicios para la arquitectura de microservicios de UM Tesorería.
+## ➡️ [Acceder a la Documentación Principal](https://um-services.github.io/UM.tesoreria.eureka-service/)
 
-## Navegación Rápida
+---
 
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/UM-services/UM.tesoreria.eureka-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/UM-services/UM.tesoreria.eureka-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/UM-services/UM.tesoreria.eureka-service/milestones)**: Ver el progreso de los hitos del proyecto.
