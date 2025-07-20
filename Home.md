@@ -1,4 +1,4 @@
-# 📋 Wiki del Proyecto UM Haberes Core Service
+# 📋 Wiki del Proyecto Eureka Service
 
 Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
