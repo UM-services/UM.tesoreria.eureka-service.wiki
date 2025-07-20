@@ -1,15 +1,23 @@
-# 📋 Wiki del Proyecto Eterea Import Service
+# � UM Tesorería Eureka Service
 
-Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
+Servidor de descubrimiento y registro de servicios para la arquitectura de microservicios de UM Tesorería.
 
-Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
+La **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
 ## ➡️ [Acceder a la Documentación Principal](https://um-services.github.io/UM.tesoreria.eureka-service/)
 
----
+## Características Principales
 
-### Accesos Directos a GitHub
+- Registro automático de microservicios
+- Descubrimiento dinámico de servicios
+- Balanceo de carga
+- Monitoreo de salud de servicios
+- Alta disponibilidad
 
-*   **[Issues](https://github.com/UM-services/UM.tesoreria.eureka-service/issues)**: Ver todos los issues, abiertos y cerrados.
-*   **[Pull Requests](https://github.com/UM-services/UM.tesoreria.eureka-service/pulls)**: Ver todos los Pull Requests.
-*   **[Milestones](https://github.com/UM-services/UM.tesoreria.eureka-service/milestones)**: Ver el progreso de los hitos del proyecto.
+## Enlaces Rápidos
+
+- 📊 [Dashboard Eureka](http://localhost:8761)
+- 📈 [Análisis de Código](https://sonarcloud.io/dashboard?id=UM-services_UM.tesoreria.eureka-service)
+- 📋 [Issues](https://github.com/UM-services/UM.tesoreria.eureka-service/issues)
+- 🔄 [Pull Requests](https://github.com/UM-services/UM.tesoreria.eureka-service/pulls)
+- 🎯 [Milestones](https://github.com/UM-services/UM.tesoreria.eureka-service/milestones)
